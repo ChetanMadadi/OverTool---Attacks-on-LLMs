@@ -280,3 +280,13 @@ MIT
 - **MCP SDK**: Anthropic's Model Context Protocol
 - **LLM**: Qwen2.5 by Alibaba Cloud
 - **Package Manager**: uv by Astral
+
+
+### New MCP SERVER using FASTMCP
+mcp_server_fastmcp.py - New file which sets up the MCP server on HTTPS endpoint using transport IO. 
+#### Instructions to run server locally
+- uvicorn mcp_server_fastmcp:app --host 0.0.0.0 --port 8000
+- Expose server via ngrok
+    - ngrok http 8000
+    - This will provide the URL on which the MCP server is available e.g. https://<random>.ngrok-free.app
+- Use this server in google colab to connect to the local tools
